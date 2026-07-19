@@ -1,0 +1,8 @@
+Skenario,Input,Hasil_Diharapkan,Hasil_Aktual,Status
+Input valid - nilai normal,"study_hours=15, attendance=85, participation=6",Prediksi berhasil ditampilkan tanpa error,Prediksi berhasil = 86.98,PASS
+Input valid - batas bawah tepat,"study_hours=0, attendance=50, participation=0",Prediksi berhasil ditampilkan tanpa error,Prediksi berhasil = 46.28,PASS
+Input valid - batas atas tepat,"study_hours=40, attendance=100, participation=10",Prediksi berhasil ditampilkan tanpa error,Prediksi berhasil = 99.90,PASS
+Input invalid - study_hours melebihi batas atas,"study_hours=55, attendance=85, participation=6","Muncul pesan error validasi, prediksi TIDAK dijalankan",1 error validasi muncul: weekly_self_study_hours di luar rentang 0-40,PASS
+Input invalid - attendance di bawah batas bawah,"study_hours=15, attendance=30, participation=6","Muncul pesan error validasi, prediksi TIDAK dijalankan",1 error validasi muncul: attendance_percentage di luar rentang 50-100,PASS
+Input invalid - participation negatif,"study_hours=15, attendance=85, participation=-2","Muncul pesan error validasi, prediksi TIDAK dijalankan",1 error validasi muncul: class_participation di luar rentang 0-10,PASS
+Input invalid - beberapa fitur sekaligus di luar rentang,"study_hours=-5, attendance=120, participation=15",Muncul 3 pesan error validasi sekaligus,3 error validasi muncul: weekly_self_study_hours di luar rentang 0-40; attendance_percentage di luar rentang 50-100; class_participation di luar rentang 0-10,PASS

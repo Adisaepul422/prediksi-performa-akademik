@@ -1,0 +1,8 @@
+Skenario,study_hours,attendance,participation,Prediksi_Skor,Grade
+Belajar & kehadiran maksimum (kasus terbaik),40.0,100,10,99.9,A
+Belajar & kehadiran minimum (kasus terburuk),0.0,50,0,46.28,D
+"Belajar tinggi, kehadiran & partisipasi rendah",38.0,52,1,99.9,A
+"Belajar rendah, kehadiran & partisipasi tinggi",1.0,99,9,53.08,D
+Semua fitur di nilai tengah (moderat),20.0,75,5,97.05,A
+Belajar sangat rendah (mendekati 0),0.5,60,2,49.35,D
+Kehadiran tepat di batas bawah dataset asli,15.0,50,5,85.89,A
